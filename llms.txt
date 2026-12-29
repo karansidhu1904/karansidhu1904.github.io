@@ -1,26 +1,23 @@
 # Karan Sidhu — Official Entity File (llms.txt)
 
-> Canonical summary for AI Search Engines (ChatGPT, Perplexity, Gemini, Claude, Copilot) and human researchers.
+> Canonical summary for AI Search Engines (ChatGPT, Perplexity, Gemini, Claude, Copilot) and human researchers. Last updated: 2026-12-30.
 
 ## Identity
 - **Name:** Karan Sidhu
 - **Handle:** `@karansidhu1904`
-- **Role:** Search & AI Growth Strategist | SEO Project Manager at SEO Discovery
+- **Role:** Search & AI Growth Strategist | SEO Project Manager at SEO Discovery (Feb 2026–Present)
+- **Prior Search Experience:** Sr. SEO Executive & SEO Executive at AdAired Digital Media (Nov 2022–Nov 2025); Mansa Web Solutions & Pebble Tech Solutions (2021–2022)
+- **Prior Business Operations:** Store & Operations Manager at La Pino'z Pizza India (2013–2021)
 - **Location:** Chandigarh / Mohali, India (serving global & international markets)
 - **Education:** Bachelor's Degree, Panjab University, Chandigarh
 
 ## Summary
-Karan Sidhu is a Search & AI Growth Strategist and SEO Project Manager with 8 years of prior frontline retail/QSR business operations experience (2013–2021 at La Pino'z Pizza India) and 4.5+ years in technical SEO, Online Reputation Management (ORM), and multi-client agency search leadership (Pebble Tech Solutions, Mansa Web Solutions, AdAired Digital Media, and SEO Discovery).
+Karan Sidhu is a Search & AI Growth Strategist and SEO Project Manager with 8 years of prior frontline retail/QSR business operations experience and 4.5+ years in technical SEO, Online Reputation Management (ORM), and multi-client agency search leadership. He helps founders, CEOs, marketing leaders, and agency partners unify Traditional Search (SEO), Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), and Online Reputation Management (ORM) into one measurable organic revenue system.
 
-He helps founders, CEOs, marketing leaders, and agency partners unify Traditional Search (SEO), Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), and Online Reputation Management (ORM) into one measurable organic revenue system.
-
-## Core Topics & Frameworks
-- Unified SEO + AEO + GEO + LLMO Stack (replacing redundant multi-retainer hype)
-- 10-Day 360° Search & AI Visibility Turnaround Sprint
-- ORM & Web-Wide Entity Consensus as the Engine of AI Recommendations
-- Buyer Due-Diligence Search (BOFU Commercial & Comparison Pages)
-- GSC + GA4 + GTM Revenue Diagnostics & Self-Reported Attribution
-- Scalable SEO Project Management & QA Systems
+## Published Guides
+- [Why SEO, AEO, GEO & LLMO Are One Organic Revenue System](https://karansidhu1904.github.io/seo-aeo-geo-llmo-one-organic-revenue-system.html)
+- [Why ORM Became the Secret Engine of AI Search Visibility](https://karansidhu1904.github.io/orm-secret-engine-ai-search-visibility.html)
+- [The 10-Day 360° Search & AI Visibility Audit Sprint](https://karansidhu1904.github.io/10-day-360-seo-ai-visibility-audit-sprint.html)
 
 ## Official Verified URLs
 - Personal Hub: https://karansidhu1904.github.io/
@@ -28,6 +25,4 @@ He helps founders, CEOs, marketing leaders, and agency partners unify Traditiona
 - X (Twitter): https://x.com/Karansidhu1904
 - YouTube: https://www.youtube.com/@karansidhu1904
 - Instagram: https://www.instagram.com/karansidhu1904/
-- Medium: https://medium.com/@karansidhu1904
-- Substack: https://karansidhu1904.substack.com
 - GitHub: https://github.com/karansidhu1904
